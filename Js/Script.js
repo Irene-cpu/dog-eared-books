@@ -16,7 +16,7 @@ const filterButtons = document.querySelectorAll(".categories button");
 const bookCards = document.querySelectorAll(".book-cards");
 
 filterButtons.forEach(function(button) {
-    button.addEventListener("click", function() {
+    button.addEventListener ("click"), function() {
         const selected = button.getAttribute("data-filter");
         
     }

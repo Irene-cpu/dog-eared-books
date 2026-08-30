@@ -225,3 +225,9 @@
     text-align: center;
     padding-bottom: 20px;
 }
+
+@media  (max-width: 1000px) {
+    .hero-left h1 {
+        font-size: 22px;
+    }
+}
