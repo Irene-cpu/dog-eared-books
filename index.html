@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/Style.css">
+    <title>Dog Eared Books</title>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="asset/Book_store_logo-removebg-preview.png" alt="">
+        </div>
+
+        <div class="menu">
+            <a href="#Home">Home</a>
+            <a href="#Browse">Browse</a>
+            <a href="#About">About</a>
+            <a href="#Contact">Contact</a>
+        </div>
+
+        <div class="cart">
+            <img src="asset/grocery-store.png" alt="">
+            <span id="cart-count">0</span>
+        </div>
+
+    </div>
+
+    <div class="hero">
+
+        <div class="hero-left">
+            <h1>DOG-EARED BOOKS</h1>
+            <p>A little shop for people who read too much</p>
+            <div class="btn">
+                <button>Browse Books</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="shelf" id="browse">
+        <div>
+            <h3>Browse The Shelf</h3>
+        </div>
+    </div>
+
+    <div class="categories">
+        <p button data-filter="all">All</p>
+        <p button data-filter="Fiction">Fiction</p>
+        <p button data-filter="Non-fiction">Non-Fiction</p>
+        <p button data-filter="poetry">Poetry</p>
+
+    </div>
+
+    <div class="books">
+        <div class="book-cards" data-genre="Non-Fiction">
+            <img src="asset/Sapien.jpeg" alt="">
+            <h4>Sapiens</h4>
+            <p>Author: Yuval Noah Harari</p>
+            <p>Genre: History</p>
+            <p>Rating: <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>8/10</p>
+            <button class="add-btn">Add to Shelf</button>
+        </div>
+
+        <div class="book-cards" data-genre="Non-Fiction">
+            <img src="asset/Clear Thinking.jpg" alt="">
+            <h4>Clear Thinking</h4>
+            <p>Author: Shane Parrish</p>
+            <p>Genre: Mindset, self-develop</p>
+            <p>Rating: <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>7.5/10</p>
+            <button class="add-btn">Add to Shelf</button>
+        </div>
+
+        <div class="book-cards" data-genre="Fiction">
+            <img src="asset/almana.jpeg" alt="">
+            <h4>The Almanack of Naval Ravikant </h4>
+            <p>Author: Eric Jorgenson</p>
+            <p>Genre: Self-help</p>
+            <p>Rating: <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>8.2/10</p>
+            <button class="add-btn">Add to Shelf</button>
+        </div>
+
+        <div class="book-cards" data-genre="poetry">
+            <img src="asset/Atomic.png" alt="">
+            <h4>Atomic Habit</h4>
+            <p>Author: James Clear</p>
+            <p>Genre: self-help</p>
+            <p>Rating: <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>9.5/10</p>
+            <button class="add-btn">Add to Shelf</button>
+        </div>
+
+        <div class="book-cards" data-genre="Non-Fiction">
+            <img src="asset/thinking.webp" alt="">
+            <h4>Thinking Fast and Slow</h4>
+            <p>Author: Daniel Kahneman</p>
+            <p>Genre: Non-fiction</p>
+            <p>Rating: <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>9/10</p>
+            <button class="add-btn">Add to Shelf</button>
+        </div>
+
+        <div class="book-cards" data-genre="Non-Fiction">
+            <img src="asset/Homodeus.webp" alt="">
+            <h4>Homo Deus</h4>
+            <p>Author: Yuval Noah Harari</p>
+            <p>Genre: Non-fiction</p>
+            <p>Rating: <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>8/10</p>
+            <button class="add-btn">Add to Shelf</button>
+        </div>
+    </div>
+
+    <div class="about" id="about">
+        <div class="about-shop">
+            <h3>About The Shop</h3>
+        </div>
+
+        <div class="about-para">
+            <p>Dog-Eared Books is a small, independent bookshop for readers who believe a good book can
+                change your day — sometimes your life. We handpick every title on our shelf with care, from quiet
+                literary fiction to poetry that lingers. Come in, stay a while.</p>
+        </div>
+    </div>
+
+    <div class="footer" id="contact">
+        <div>
+            <h4>Subscribe to Our Newsletter</h4>
+        </div>
+
+        <div class="footer-para">
+            <p>New arrivals, reading lists, and quiet recommendations — straight to your inbox.</p>
+        </div>
+
+        <div class="email">
+            <form action="">
+                <label for="email" style="display: none;">Email</label>
+                <input type="email" id="email" name="email" placeholder="Email Address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+        <div class="reserved">© 2025 Dog-Eared Books. All rights reserved.</div>
+
+    </div>
+
+
+    <script src="Js/Script.js"></script>
+</body>
+
+</html>

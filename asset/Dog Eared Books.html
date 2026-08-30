@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/Style.css">
+    <title>Dog Eared Books</title>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="asset/Book_store_logo-removebg-preview.png" alt="">
+        </div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">Browse</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="cart">
+            <img src="asset/grocery-store.png" alt="">
+        </div>
+
+    </div>
+
+    <div class="hero">
+
+        <div class="hero-left">
+            <h1>DOG-EARED BOOKS</h1>
+            <p>A little shop for people who read too much</p>
+            <div class="btn">
+                <button>Browse Books</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="shelf">
+        <div>
+            <h3>Browse The Shelf</h3>
+        </div>
+
+    </div>
+    <div class="books">
+        <div class="book-cards">
+            <img src="asset/Sapien.jpeg" alt="">
+            <h4>Sapien</h4>
+            <p>Author: Noah Yuval Harari</p>
+            <p>Genre: History</p>
+            <p>Rating: <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>8/10</p>
+            <button>Add to Shelf</button>
+        </div>
+
+        <div class="book-cards">
+            <img src="asset/Clear Thinking.jpg" alt="">
+            <h4>Clear Thinking</h4>
+            <p>Author: Shane Parrish</p>
+            <p>Genre: Mindset, self-develop</p>
+            <p>Rating: <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>7.5/10</p>
+            <button>Add to Shelf</button>
+        </div>
+
+        <div class="book-cards">
+            <img src="asset/almana.jpeg" alt="">
+            <h4>The Almanack of Naval Ravikant </h4>
+            <p>Author: Eric Jorgenson</p>
+            <p>Genre: Self-help</p>
+            <p>Rating: <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>8.2/10</p>
+            <button>Add to Shelf</button>
+        </div>
+
+        <div class="book-cards">
+            <img src="asset/Atomic.png" alt="">
+            <h4>Atomic Habit</h4>
+            <p>Author: James Clear</p>
+            <p>Genre: self-help</p>
+            <p>Rating: <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>9.5/10</p>
+            <button>Add to Shelf</button>
+        </div>
+
+        <div class="book-cards">
+            <img src="asset/thinking.webp" alt="">
+            <h4>Thinking Fast and Slow</h4>
+            <p>Author: Daniel Kahneman</p>
+            <p>Genre: Non-fiction</p>
+            <p>Rating: <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>9/10</p>
+            <button>Add to Shelf</button>
+        </div>
+
+        <div class="book-cards">
+            <img src="asset/Homodeus.webp" alt="">
+            <h4>Homo Deus</h4>
+            <p>Author: Noah Yuval Harari</p>
+            <p>Genre: Non-fiction</p>
+            <p>Rating: <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>8/10</p>
+            <button>Add to Shelf</button>
+        </div>
+    </div>
+
+
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+
+</html>
