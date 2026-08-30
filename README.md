@@ -14,17 +14,24 @@ Dog-Eared Books is a practice project built to strengthen front-end fundamentals
 
 
 Features
-Responsive navbar with logo, menu, and cart icon
-Hero section with call-to-action button
-Genre filter (All / Fiction / Non-Fiction / Poetry)
-Book card grid — cover image, title, author, genre, and star rating
-About section introducing the shop
-Newsletter signup section
+
+![plus](https://www.readmecodegen.com/api/social-icon?name=plus&size=24&animation=shake)Responsive navbar with logo, menu, and cart icon
+
+![plus](https://www.readmecodegen.com/api/social-icon?name=plus&size=24&animation=shake)Hero section with call-to-action button
+
+![plus](https://www.readmecodegen.com/api/social-icon?name=plus&size=24&animation=shake)Genre filter (All / Fiction / Non-Fiction / Poetry)
+
+![plus](https://www.readmecodegen.com/api/social-icon?name=plus&size=24&animation=shake)Book card grid — cover image, title, author, genre, and star rating
+
+![plus](https://www.readmecodegen.com/api/social-icon?name=plus&size=24&animation=shake)About section introducing the shop
+
+![plus](https://www.readmecodegen.com/api/social-icon?name=plus&size=24&animation=shake)Newsletter signup section
+
 Tech Stack
-HTML5
-CSS3
-JavaScript (basic DOM interactivity)
-Known Issues / Improvements Planned
+
+![html5](https://www.readmecodegen.com/api/social-icon?name=html5&size=24)
+![css3](https://www.readmecodegen.com/api/social-icon?name=css3&size=24)
+![javascript](https://www.readmecodegen.com/api/social-icon?name=javascript&size=24) 
 
 This project is still being polished. Currently working on:
 
